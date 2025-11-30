@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Amrutam Pharmaceuticals",
+    "slug": "amrutam-pharmaceuticals",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "amrutam",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#3498db"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.amrutam.pharmaceuticals",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to camera for video calls.",
+        "NSMicrophoneUsageDescription": "This app needs access to microphone for video calls."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3498db"
+      },
+      "package": "com.amrutam.pharmaceuticals",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {},
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
